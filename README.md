@@ -1,22 +1,22 @@
-# 📊 Análise de Vendas com Python
+# Análise de Vendas com Python
 
 Este projeto realiza uma análise exploratória simples de dados de vendas utilizando Python, Pandas e Matplotlib. 
 O objetivo é demonstrar habilidades em manipulação de dados, geração de insights e visualização com gráficos.
 
-## 🔧 Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 - Python
 - Pandas
 - Matplotlib
 - Jupyter Notebook
 
-## 📁 Estrutura dos Arquivos
+## Estrutura dos Arquivos
 
 - `vendas.csv` – Arquivo com dados simulados de vendas.
 - `analise_vendas.ipynb` – Notebook com toda a lógica de análise e visualização.
 - `README.md` – Documentação do projeto.
 
-## 🧠 Funcionalidades
+## Funcionalidades
 
 - Cálculo do total vendido por vendedor, produto e data
 - Criação de gráficos de:
@@ -25,7 +25,7 @@ O objetivo é demonstrar habilidades em manipulação de dados, geração de ins
   - Linha (evolução diária das vendas)
 - Análise de desempenho de vendas com base em um dataset simples
 
-## 📝 Como Executar
+## Como Executar
 
 1. Faça o clone deste repositório:
 ```bash
